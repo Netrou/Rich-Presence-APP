@@ -1,0 +1,18 @@
+{
+  "name": "Presence Studio",
+  "short_name": "Presence",
+  "description": "Simulateur mobile de Rich Presence Discord pour iPhone et Android.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0f13",
+  "theme_color": "#111318",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
